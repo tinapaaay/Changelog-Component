@@ -2,6 +2,8 @@
 
 A responsive changelog component built with HTML and CSS.
 
+**Live site:** [https://tinapaaay.github.io/Changelog-Component/](https://tinapaaay.github.io/Changelog-Component/)
+
 This project displays a list of website updates in a clean timeline layout. I built it to practice CSS positioning, layout, and responsive design.
 
 ## Features
